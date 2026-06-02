@@ -1,0 +1,24 @@
+name: Feature request
+description: Propose a new tool or a change to an existing one.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The task you want an agent to do
+      description: Describe it in the natural language you'd actually use.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Tool or change you have in mind
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This needs a new/changed MCP tool, not just a change in the comfy-vault library.
+          required: true
