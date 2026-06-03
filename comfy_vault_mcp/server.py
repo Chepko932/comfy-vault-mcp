@@ -75,12 +75,13 @@ def vault_orphans(
 
 @mcp.tool()
 def vault_lora_info(lora_path: str) -> dict[str, object]:
-    """Look up Civitai metadata for one model/LoRA file by its content hash.
+    """Look up Civitai metadata for any model file by its content hash.
 
-    Hashes the file and queries Civitai by SHA256. Returns the model name, type,
-    base model and version, or ``{"found": false}`` if Civitai has no match.
-    Runs offline against recorded fixtures when COMFY_VAULT_CIVITAI_FIXTURES is
-    set.
+    Works for checkpoints, LoRAs, VAEs, and so on (the name is a historical
+    artefact). Hashes the file and queries Civitai by SHA256. Returns the model
+    name, type, base model and version, or ``{"found": false}`` if Civitai has no
+    match. Runs offline against recorded fixtures when
+    COMFY_VAULT_CIVITAI_FIXTURES is set.
     """
     path = Path(lora_path)
     if not path.is_file():

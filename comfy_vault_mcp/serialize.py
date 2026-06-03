@@ -71,6 +71,4 @@ def duplicates_to_dict(
 def metadata_to_dict(meta: CivitaiMetadata | None) -> dict[str, object]:
     if meta is None:
         return {"found": False}
-    payload = meta.model_dump()
-    payload["found"] = True
-    return payload
+    return {"found": True, **meta.model_dump()}

@@ -11,9 +11,14 @@ git clone https://github.com/Chepko932/comfy-vault-mcp
 cd comfy-vault-mcp
 python -m venv .venv
 . .venv/bin/activate            # Windows: .venv\Scripts\activate
-# install the library from source while iterating on both repos:
-pip install -e ../comfy-vault
-pip install -e ".[dev]"
+pip install -e ".[dev]"         # pulls comfy-model-vault from PyPI
+```
+
+If you are iterating on the hero library at the same time, install it from a
+local checkout *before* the line above:
+
+```bash
+pip install -e ../comfy-vault   # only if you have the hero repo checked out alongside
 ```
 
 ## Before a PR

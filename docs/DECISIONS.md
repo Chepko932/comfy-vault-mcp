@@ -9,7 +9,7 @@ normally; no source from the hero repo is copied in. This keeps a single source
 of truth for the scanning/hashing/Civitai logic and lets this server inherit bug
 fixes by bumping a version. The consequence: the hero package must be installable
 (published to PyPI, or installed from source) for this repo's CI to be green —
-the maintainer publishes `comfy-vault` first, then this satellite.
+the maintainer publishes `comfy-model-vault` first, then this satellite.
 
 ## ADR-0002: Thin tools, logic stays in the library
 

@@ -1,5 +1,8 @@
 # comfy-vault-mcp
 
+[![PyPI](https://img.shields.io/pypi/v/comfy-vault-mcp)](https://pypi.org/project/comfy-vault-mcp/)
+[![CI](https://github.com/Chepko932/comfy-vault-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Chepko932/comfy-vault-mcp/actions/workflows/ci.yml)
+
 An [MCP](https://modelcontextprotocol.io) server that exposes
 [comfy-vault](https://github.com/Chepko932/comfy-vault) to coding agents, so
 you can ask Claude or Codex to audit and clean up your ComfyUI model library in
