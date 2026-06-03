@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0] - 2026-06-02
 
-First release. Wraps `comfy-vault>=0.2` (a real dependency, not vendored) as an
+First release. Wraps `comfy-model-vault>=0.2` (a real dependency, not vendored) as an
 MCP server.
 
 ### Added

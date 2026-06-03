@@ -5,8 +5,9 @@ An [MCP](https://modelcontextprotocol.io) server that exposes
 you can ask Claude or Codex to audit and clean up your ComfyUI model library in
 plain language.
 
-It wraps the `comfy-vault` library (a real dependency — not vendored) as five
-tools. The agent calls them; comfy-vault does the work.
+It wraps the comfy-vault library (PyPI package `comfy-model-vault`, a real
+dependency — not vendored) as five tools. The agent calls them; comfy-vault does
+the work.
 
 ## Tools
 
@@ -24,7 +25,8 @@ tools. The agent calls them; comfy-vault does the work.
 pip install comfy-vault-mcp
 ```
 
-This installs `comfy-vault` as a dependency. Python 3.10+.
+This installs `comfy-model-vault` (the comfy-vault library) as a dependency.
+Python 3.10+.
 
 ## Use with Claude Code
 

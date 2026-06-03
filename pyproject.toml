@@ -23,12 +23,12 @@ classifiers = [
     "Topic :: Utilities",
 ]
 dependencies = [
-    "comfy-vault>=0.2",
+    "comfy-model-vault>=0.2",
     "mcp>=1.0",
 ]
 
 [project.optional-dependencies]
-civitai = ["comfy-vault[civitai]>=0.2"]
+civitai = ["comfy-model-vault[civitai]>=0.2"]
 dev = [
     "pytest>=8.0",
     "pytest-cov>=5.0",

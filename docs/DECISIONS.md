@@ -4,7 +4,7 @@
 
 **Date:** 2026-06-02 · **Status:** Accepted
 
-`comfy_vault` is declared in `pyproject.toml` as `comfy-vault>=0.2` and imported
+`comfy_vault` is declared in `pyproject.toml` as `comfy-model-vault>=0.2` and imported
 normally; no source from the hero repo is copied in. This keeps a single source
 of truth for the scanning/hashing/Civitai logic and lets this server inherit bug
 fixes by bumping a version. The consequence: the hero package must be installable
