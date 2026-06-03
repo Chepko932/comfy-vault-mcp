@@ -1,13 +1,13 @@
 # Contributing to comfy-vault-mcp
 
-This repo is a thin MCP wrapper over [comfy-vault](https://github.com/comfy-vault/comfy-vault).
+This repo is a thin MCP wrapper over [comfy-vault](https://github.com/Chepko932/comfy-vault).
 Most behaviour changes belong in that library; this repo changes when a *tool*
 needs adding, renaming, or reshaping.
 
 ## Development setup
 
 ```bash
-git clone https://github.com/comfy-vault/comfy-vault-mcp
+git clone https://github.com/Chepko932/comfy-vault-mcp
 cd comfy-vault-mcp
 python -m venv .venv
 . .venv/bin/activate            # Windows: .venv\Scripts\activate

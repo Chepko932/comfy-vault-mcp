@@ -18,5 +18,5 @@ MCP server.
   and its tests run without network or an API key.
 - stdio transport entry point `comfy-vault-mcp` for Claude Code and Codex CLI.
 
-[Unreleased]: https://github.com/comfy-vault/comfy-vault-mcp/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/comfy-vault/comfy-vault-mcp/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Chepko932/comfy-vault-mcp/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Chepko932/comfy-vault-mcp/releases/tag/v0.1.0
